@@ -124,7 +124,7 @@ The raw Excel files required several transformations before analysis:
 
 ## About
 
-Built by [Your Name] as part of a data analyst portfolio.  
+Built by [Alexandru Arbanas] as part of a data analyst portfolio.  
 Focused on demonstrating practical SQL skills on a real-world dataset with a clear analytical narrative.
 
-[LinkedIn](#) · [Portfolio](#)
+[LinkedIn](https://www.linkedin.com/in/arbanas-alexandru-81070b224/) · [Portfolio](https://github.com/Cancoon14?tab=repositories)
